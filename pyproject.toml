@@ -1,0 +1,12 @@
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+addopts = "-q --cov=domain --cov=adapters --cov-report=term-missing"
+testpaths = ["tests"]
+
+
